@@ -1,0 +1,7 @@
+build
+.west
+.venv
+
+modules
+zephyr
+zmk
